@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'doubao' => [
+        'ark_api_key' => env('ARK_API_KEY'),
+    ],
+
 ];
